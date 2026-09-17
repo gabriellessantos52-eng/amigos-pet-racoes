@@ -1,243 +1,335 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amigos Pet Rações — Casa de ração em Bauru, Nova Esperança</title>
+<meta name="description" content="Casa de ração no bairro Nova Esperança, em Bauru. Ração a granel, rações para cães, gatos, aves e roedores, medicamentos, higiene e acessórios. Entrega na região.">
 
-    <meta charset="UTF-8">
+<meta property="og:title" content="Amigos Pet Rações">
+<meta property="og:description" content="Rações, petiscos, acessórios e higiene para o seu pet. Nova Esperança, Bauru.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/logo.png">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="assets/img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <title>Amigos Pet Rações</title>
-
-    <link rel="stylesheet" href="css/style.css">
-
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <header>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#produtos">Produtos</a>
-            <a href="#promocoes">Promoções</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#contato">Contato</a>
-        </nav>
+<!-- ===== CABEÇALHO =====
+     Une o cabeçalho compacto do mobile (logo + botão de telefone + endereço
+     que recolhe ao rolar) com o menu de navegação usado no desktop. -->
+<header class="header" id="topo">
+  <div class="container header__top">
+    <a class="header__logo" href="#topo" aria-label="Amigos Pet Rações, ir para o início">
+      <img src="assets/img/logo.png" alt="Logo da Amigos Pet Rações" width="48" height="48">
+      <span class="header__logo-text">Amigos Pet Rações</span>
+    </a>
 
-    </header>
+    <div class="header__acoes">
+      <button class="header__whats" id="btnWhatsHeader" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.1.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C11.6 9 11.1 7.8 11 7.4c-.1-.4-.3-.3-.5-.3h-.4c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.6 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/>
+          <path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.3 1 1-3.2-.2-.3c-.9-1.5-1.4-3.2-1.4-4.9 0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.8 8.9-8.3 8.9z"/>
+        </svg>
+        <span>(14) 99905-9368</span>
+      </button>
 
-
-    <main>
-
-        <section id="inicio">
-
-    <h1>Amigos Pet Rações</h1>
-
-    <h2>Tudo para o seu melhor amigo!</h2>
-
-    <p>
-        Rações, acessórios, medicamentos e muito mais
-        para cuidar do seu pet.
-    </p>
-
-    <a href="#contato">Fale conosco</a>
-
-</section>
-
-
-        <section id="produtos">
-
-    <h2>Produtos</h2>
-
-    <p>
-        Encontre produtos para cuidar do seu pet.
-    </p>
-
-    <div class="categorias">
-
-        <div class="categoria">
-            <h3>🐶 Cães</h3>
-            <p>Rações e produtos para cães.</p>
-        </div>
-
-        <div class="categoria">
-            <h3>🐱 Gatos</h3>
-            <p>Rações e produtos para gatos.</p>
-        </div>
-
-        <div class="categoria">
-            <h3>🐰 Pequenos animais</h3>
-            <p>Produtos para coelhos e hamsters.</p>
-        </div>
-
-        <div class="categoria">
-            <h3>🦜 Aves</h3>
-            <p>Produtos para papagaios, calopsitas e pássaros.</p>
-        </div>
-
-        <div class="categoria">
-            <h3>🐢 Outros animais</h3>
-            <p>Produtos para tartarugas e outros pets.</p>
-        </div>
-
+      <button class="menu-botao" id="menuBotao" aria-expanded="false" aria-controls="menu">
+        <span class="menu-botao__barras" aria-hidden="true"></span>
+        <span class="menu-botao__rotulo">Menu</span>
+      </button>
     </div>
 
-    <h3>Marcas que trabalhamos</h3>
+    <nav class="menu" id="menu" aria-label="Navegação principal">
+      <ul class="menu__lista">
+        <li><a href="#sobre">A loja</a></li>
+        <li><a href="#servicos">Produtos</a></li>
+        <li><a href="#marcas">Marcas</a></li>
+        <li><a href="#entrega">Entrega</a></li>
+        <li><a href="#fotos">Fotos</a></li>
+        <li><a href="#visite">Onde estamos</a></li>
+      </ul>
+    </nav>
+  </div>
 
-    <p>
-        Special Dog, Special Cat, Spert, Premier,
-        Fórmula Natural e Uau.
-    </p>
+  <div class="container header__bottom">
+    <span class="header__bottom-item">
+      <svg class="header__pin" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+        <path d="M12 2C7.6 2 4 5.6 4 10c0 5.4 6.7 11.2 7 11.4a1.5 1.5 0 0 0 2 0c.3-.2 7-6 7-11.4 0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+      </svg>
+      Rua Sargento José dos Santos, 10-75 — Nova Esperança, Bauru/SP
+    </span>
+    <span class="header__bottom-item header__bottom-horario">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13h-1.5v6l4.7 2.8.75-1.23-4-2.37V7Z"/>
+      </svg>
+      Seg a sáb, 9h às 19h
+    </span>
+  </div>
+</header>
 
-</section>
+<main id="conteudo">
 
-
-        <section id="promocoes">
-
-    <h2>Promoções e novidades</h2>
-
-    <p>
-        Confira nossas ofertas e fique por dentro das novidades
-        da Amigos Pet Rações.
-    </p>
-
-    <div class="promocoes">
-
-        <div class="promocao">
-            <h3>🔥 Ofertas especiais</h3>
-            <p>
-                Consulte nossas promoções diretamente pelo WhatsApp.
-            </p>
-
-            <a href="#contato">Consultar promoção</a>
-        </div>
-
-        <div class="promocao">
-            <h3>🆕 Novidades</h3>
-            <p>
-                Confira os novos produtos disponíveis em nossa loja.
-            </p>
-
-            <a href="#produtos">Ver produtos</a>
-        </div>
-
-    </div>
-
-</section>
-
-
-        <section id="sobre">
-
-    <h2>Sobre a Amigos Pet Rações</h2>
-
-    <p>
-        Há 4 anos, a Amigos Pet Rações oferece produtos
-        para cuidar dos animais e facilitar a vida dos seus tutores.
-    </p>
-
-    <div class="informacoes-loja">
-
-        <div class="informacao">
-            <h3>📍 Endereço</h3>
-            <p>
-                Rua Sargento José dos Santos, 10-75
-            </p>
-        </div>
-
-        <div class="informacao">
-            <h3>🕘 Horário</h3>
-            <p>
-               das 09:00 às 19:00.
-            </p>
-        </div>
-
-        <div class="informacao">
-            <h3>🚚 Entregas</h3>
-            <p>
-                Realizamos entregas nas regiões do Nova Esperança,
-                3 Américas, Jaraguá e Edson Silva.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-        <section id="contato">
-
-    <h2>Entre em contato</h2>
-
-    <p>
-        Ficou com alguma dúvida? Entre em contato com a
-        Amigos Pet Rações.
-    </p>
-
-    <div class="contatos">
-
-        <div class="contato">
-            <h3>📱 WhatsApp</h3>
-
-            <p>
-                (14) 99905-9368
-            </p>
-
-            <a href="https://wa.me/5514999059368" target="_blank">
-                Falar pelo WhatsApp
-            </a>
-        </div>
-
-
-        <div class="contato">
-            <h3>📷 Instagram</h3>
-
-            <p>
-                @amigospet.racoes
-            </p>
-
-            <a href="https://www.instagram.com/amigospet.racoes/"
-               target="_blank">
-                Acessar Instagram
-            </a>
-        </div>
-
-
-        <div class="contato">
-            <h3>📍 Endereço</h3>
-
-            <p>
-                Rua Sargento José dos Santos, 10-75
-            </p>
-        </div>
-
-
-        <div class="contato">
-            <h3>🕘 Horário</h3>
-
-            <p>
-                Das 09:00 às 19:00.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-    </main>
-
-
-    <footer>
-
-        <p>
-            © 2026 Amigos Pet Rações
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__texto">
+        <p class="hero__chamada">Casa de ração no Nova Esperança</p>
+        <h1>Ração a granel e tudo que o seu pet precisa, pertinho de casa.</h1>
+        <p class="hero__descricao">
+          Há mais de quatro anos alimentando cães, gatos, pássaros, aves e roedores de Bauru.
+          Você pergunta pelo WhatsApp, a gente separa e entrega na região.
         </p>
+        <div class="hero__acoes">
+          <a class="botao botao--principal" href="https://wa.me/5514999059368" target="_blank" rel="noopener" data-whats>Pedir pelo WhatsApp</a>
+          <a class="botao botao--linha" href="#visite">Como chegar</a>
+        </div>
+        <ul class="hero__fatos">
+          <li><strong>9h às 19h</strong><span>Segunda a sábado</span></li>
+          <li><strong>Entrega grátis</strong><span>Na região da loja</span></li>
+          <li><strong>A granel</strong><span>Compre a quantidade certa</span></li>
+        </ul>
+      </div>
 
-    </footer>
+      <div class="hero__imagem">
+        <img src="assets/img/logo.png" alt="Marca da Amigos Pet Rações, com a silhueta de um cão e um gato" width="420" height="420">
+      </div>
+    </div>
+  </section>
 
+  <!-- ===== SOBRE NÓS ===== -->
+  <section class="section" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="container section__grade">
+      <div>
+        <h2 id="sobre-titulo" class="section__title">A loja</h2>
+        <p class="sobre__texto">
+          Há mais de quatro anos cuidando de quem você mais ama. A Amigos Pet Rações fica no
+          bairro Nova Esperança, em Bauru, e oferece rações, petiscos, acessórios, medicamentos
+          e produtos de higiene para cães, gatos e outros animais, sempre com atendimento
+          próximo e feito sob medida para cada tutor e seu pet.
+        </p>
+        <p class="sobre__texto">
+          Além de vender, a loja ajuda a escolher: qual ração combina com a idade e o porte do
+          animal, quanto comprar e como fazer a transição de marca sem sustos.
+        </p>
+      </div>
 
-    <script src="js/script.js"></script>
+      <ul class="destaques">
+        <li>
+          <h3>Ração no granel</h3>
+          <p>O carro-chefe da loja. Você leva a quantidade que precisa, sem pagar por um pacote inteiro.</p>
+        </li>
+        <li>
+          <h3>Orientação sobre o produto</h3>
+          <p>Dicas de alimentação, higiene e cuidados na hora da compra, presencialmente ou pelo WhatsApp.</p>
+        </li>
+        <li>
+          <h3>Entrega na vizinhança</h3>
+          <p>Ração pesa. A gente leva até a sua porta nos bairros próximos.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
+  <!-- ===== PRODUTOS E SERVIÇOS =====
+       Une a lista de serviços com ícones (mobile) com as categorias de ração
+       por tipo de animal levantadas no questionário. -->
+  <section class="section section--alt" id="servicos" aria-labelledby="servicos-titulo">
+    <div class="container">
+      <div class="section__cabecalho">
+        <h2 id="servicos-titulo" class="section__title">O que você encontra</h2>
+        <p>Alimentação, saúde e cuidado do dia a dia para vários tipos de animais.</p>
+      </div>
+
+      <ul class="servicos">
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">🐕</span>
+          <h3>Ração para cães e gatos</h3>
+          <p>Pacote fechado ou a granel, para filhotes e adultos.</p>
+        </li>
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">🦜</span>
+          <h3>Ração para aves e pássaros</h3>
+          <p>Calopsitas, papagaios e outras aves de estimação.</p>
+        </li>
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">🐹</span>
+          <h3>Ração para roedores</h3>
+          <p>Coelhos, hamsters e outros pequenos animais.</p>
+        </li>
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">💊</span>
+          <h3>Medicamentos</h3>
+          <p>Itens de uso veterinário para o cuidado da rotina.</p>
+        </li>
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">🧼</span>
+          <h3>Higiene e petiscos</h3>
+          <p>Produtos de banho, limpeza e petiscos para recompensa.</p>
+        </li>
+        <li class="servicos__item">
+          <span class="servicos__icone" aria-hidden="true">🦴</span>
+          <h3>Acessórios</h3>
+          <p>Itens do dia a dia para o conforto do seu animal.</p>
+        </li>
+      </ul>
+
+      <p class="nota">Não achou o que procura? Pergunte no WhatsApp — o estoque muda toda semana.</p>
+    </div>
+  </section>
+
+  <!-- ===== MARCAS ===== -->
+  <section class="section" id="marcas" aria-labelledby="marcas-titulo">
+    <div class="container">
+      <div class="section__cabecalho">
+        <h2 id="marcas-titulo" class="section__title">Marcas que trabalhamos</h2>
+        <p>As principais linhas de ração disponíveis na loja.</p>
+      </div>
+      <ul class="marcas">
+        <li>Special Dog</li>
+        <li>Golden</li>
+        <li>Dog Choni</li>
+      </ul>
+      <p class="nota">Outras marcas podem ser consultadas diretamente com a loja.</p>
+    </div>
+  </section>
+
+  <!-- ===== ENTREGA ===== -->
+  <section class="section section--verde" id="entrega" aria-labelledby="entrega-titulo">
+    <div class="container section__grade">
+      <div>
+        <h2 id="entrega-titulo" class="section__title">Entrega</h2>
+        <p>
+          Fazemos entrega sem taxa na região próxima à loja e atendemos toda Bauru com taxa
+          combinada na hora do pedido.
+        </p>
+        <a class="botao botao--claro" href="https://wa.me/5514999059368" target="_blank" rel="noopener" data-whats>Combinar minha entrega</a>
+      </div>
+      <div>
+        <h3 class="bairros__titulo">Bairros atendidos sem taxa</h3>
+        <ul class="bairros">
+          <li>Nova Esperança</li>
+          <li>3 Américas</li>
+          <li>Jaraguá</li>
+          <li>Edson Silva</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOTOS DA LOJA ===== -->
+  <section class="section" id="fotos" aria-labelledby="fotos-titulo">
+    <div class="container">
+      <div class="section__cabecalho">
+        <h2 id="fotos-titulo" class="section__title">Fotos da loja</h2>
+        <p>Fachada, interior e produtos disponíveis no balcão.</p>
+      </div>
+
+      <!-- Fotos reais da loja (fachada, prateleiras e acessórios) -->
+      <div class="fotos">
+        <figure class="fotos__item fotos__item--topo">
+          <img src="assets/img/fachada.jpg" alt="Fachada da Amigos Pet Rações, com o letreiro da loja e a marquise laranja">
+          <figcaption>Fachada da loja</figcaption>
+        </figure>
+        <figure class="fotos__item">
+          <img src="assets/img/interior.jpg" alt="Prateleiras internas com rações e petiscos organizados por marca">
+          <figcaption>Interior e produtos</figcaption>
+        </figure>
+        <figure class="fotos__item">
+          <img src="assets/img/acessorios.jpg" alt="Expositor de coleiras, guias e brinquedos para cães e gatos">
+          <figcaption>Acessórios e brinquedos</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ONDE ESTAMOS (horários + contato + mapa) ===== -->
+  <section class="section section--alt" id="visite" aria-labelledby="visite-titulo">
+    <div class="container section__grade">
+      <div>
+        <h2 id="visite-titulo" class="section__title">Onde estamos</h2>
+
+        <address class="endereco">
+          Rua Sargento José dos Santos, 10-75<br>
+          Nova Esperança — Bauru/SP
+        </address>
+
+        <div class="horarios">
+          <div class="horarios__row">
+            <span class="horarios__dia">Segunda a sábado</span>
+            <span class="horarios__hora">09:00 às 19:00</span>
+          </div>
+          <div class="horarios__row">
+            <span class="horarios__dia">Domingo</span>
+            <span class="horarios__hora">Fechado</span>
+          </div>
+        </div>
+
+        <p class="status" id="statusLoja" aria-live="polite"></p>
+
+        <ul class="contatos">
+          <li><a href="https://wa.me/5514999059368" target="_blank" rel="noopener" data-whats>WhatsApp (14) 99905-9368</a></li>
+          <li><a href="tel:+5514999059368">Ligar para a loja</a></li>
+          <li><a href="https://www.instagram.com/amigospet.racoes/" target="_blank" rel="noopener">Instagram @amigospet.racoes</a></li>
+        </ul>
+      </div>
+
+      <div class="mapa">
+        <iframe
+          title="Mapa com a localização da Amigos Pet Rações"
+          src="https://www.google.com/maps?q=Rua+Sargento+Jos%C3%A9+dos+Santos,+10-75,+Nova+Esperan%C3%A7a,+Bauru+-+SP&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHAMADA PARA CONTATO ===== -->
+  <section class="cta">
+    <div class="container">
+      <p class="cta__texto">Precisa de ajuda para escolher o produto certo para o seu pet?</p>
+      <a class="cta__botao" href="https://wa.me/5514999059368" target="_blank" rel="noopener" data-whats>Falar pelo WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer class="footer" id="contato">
+  <div class="container footer__inner">
+    <div class="footer__marca">
+      <img src="assets/img/logo.png" alt="" width="44" height="44" aria-hidden="true">
+      <p>Amigos Pet Rações<br><span>Nova Esperança — Bauru/SP</span></p>
+    </div>
+
+    <nav class="footer__redes" aria-label="Links do rodapé">
+      <a href="https://www.instagram.com/amigospet.racoes/" target="_blank" rel="noopener" class="footer__link">Instagram</a>
+      <span class="footer__separador" aria-hidden="true">|</span>
+      <a href="https://wa.me/5514999059368" target="_blank" rel="noopener" class="footer__link" data-whats>WhatsApp</a>
+      <span class="footer__separador" aria-hidden="true">|</span>
+      <a href="#topo" class="footer__link">Voltar ao topo</a>
+    </nav>
+
+    <p class="footer__copy">
+      &copy; <span id="ano"></span> Amigos Pet Rações — CNPJ 43.331.499/0001-22
+    </p>
+  </div>
+</footer>
+
+<!-- Botão flutuante de WhatsApp -->
+<a href="https://wa.me/5514999059368" target="_blank" rel="noopener" class="fab-whats" id="fabWhats" aria-label="Falar no WhatsApp" data-whats>
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.42 1.32-1.95 1.37-.5.05-.96.23-3.24-.68-2.72-1.08-4.44-3.86-4.58-4.04-.13-.18-1.09-1.45-1.09-2.77 0-1.32.69-1.97.94-2.24.24-.27.53-.34.71-.34.18 0 .35 0 .51.01.16 0 .38-.06.6.46.23.55.77 1.9.84 2.04.07.14.11.3.02.48-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.14-.27.28-.12.55.15.27.66 1.09 1.42 1.77.98.87 1.8 1.15 2.07 1.28.27.14.42.11.58-.07.16-.18.67-.78.85-1.05.18-.27.35-.22.6-.13.24.09 1.55.73 1.82.86.27.14.45.2.51.31.07.11.07.64-.17 1.32Z"/>
+  </svg>
+</a>
+
+<script src="js/script.js"></script>
 </body>
-
 </html>

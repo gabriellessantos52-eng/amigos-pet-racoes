@@ -1,46 +1,76 @@
-# Amigos Pet Rações 🐾
+# Amigos Pet Rações — versão integrada
 
-Projeto desenvolvido para o módulo de Desenvolvimento Web Responsivo dos cursos de Análise e Desenvolvimento de Sistemas e Ciências da Computação.
+Site institucional responsivo em HTML, CSS e JavaScript puros.
+Um único `index.html` atende celular, tablet, notebook e desktop.
 
-## 📌 Sobre o projeto
+## Estrutura
 
-O projeto consiste no desenvolvimento de uma página responsiva para a loja Amigos Pet Rações. A página apresentará informações sobre a empresa, produtos, promoções e formas de contato.
+```
+amigos-pet-racoes-integrado/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    └── img/
+        └── logo.png
+```
 
-O site será adaptado para diferentes tamanhos de tela, como computadores, tablets e celulares.
+A organização de pastas (`css/`, `js/`) é a mesma usada pela equipe mobile.
 
-## 🛠️ Tecnologias utilizadas
+## Como rodar
 
-- HTML5
-- CSS3
-- JavaScript
+Abra o `index.html` no navegador ou use a extensão Live Server do VS Code.
+Para publicar na Vercel, aponte para a raiz desta pasta — é um projeto estático, sem build.
 
-## 📂 Estrutura do projeto
+## Estratégia de responsividade
 
-- `index.html`: estrutura principal da página
-- `css/`: arquivos de estilização
-- `imagem/`: imagens utilizadas no site
-- `js/`: arquivos JavaScript
+O CSS é **mobile-first**: o estilo base é o layout do time mobile e as media queries
+com `min-width` ampliam o layout conforme a tela cresce. Nenhuma seção é duplicada.
 
-## ▶️ Como executar o projeto
+| Breakpoint | O que muda |
+|---|---|
+| base (até 639px) | uma coluna, menu em painel, botões de largura total |
+| 640px | serviços, fotos e marcas em 3 colunas; botões lado a lado |
+| 768px | menu horizontal no cabeçalho; seções em duas colunas; textos alinhados à esquerda |
+| 1024px | espaçamentos maiores, menu à direita do logo, tipografia ampliada |
+| 1280px | largura máxima de 1180px, hero com logo em tamanho cheio |
 
-1. Baixe ou clone este repositório.
-2. Abra a pasta do projeto no Visual Studio Code.
-3. Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server.
-4. No Visual Studio Code, também é possível clicar em **Go Live**.
+## JavaScript
 
-## 👥 Integrantes e responsabilidades
+- Link do WhatsApp com mensagem padrão aplicado a todos os `[data-whats]`
+- Menu responsivo (abre/fecha, fecha ao clicar num link, com Esc e ao voltar para desktop)
+- Cabeçalho compacto ao rolar (o endereço recolhe)
+- Botão flutuante some ao chegar no rodapé
+- Destaque do link da seção visível
+- Aviso "aberto agora / fechado agora" calculado pelo horário real (seg–sáb, 09:00–19:00)
+- Ano do rodapé automático
 
-- Felipe de Almeida Dias — estilização do projeto, imagens e paleta de cores
-- Gabrielle Sousa — questionário, GitHub e documentação
-- Julia Otomo Duarte — preenchimento do relatório de entrega e organização das evidências do projeto
-- João Rafael Vitorino de Bortoli — definição do escopo e protótipo/rascunho do layout
-- Mateus Tebaldi — definição do escopo e protótipo/rascunho do layout
-- Miguel Carvalho De Oliveira Pinto — contato com a empresa e organização das comprovações
-- Misael Elias de Sousa — estrutura inicial e organização das pastas e arquivos
-- Renan Floriano Ferrari — responsável pela coleta de imagens da loja e pela criação das variáveis iniciais da paleta de cores no arquivo CSS.
-- Willian Martins Pereira — responsável pela criação do protótipo do projeto no Figma.
+## Pendências
 
+1. **Foto de acessórios em baixa resolução** — a imagem de coleiras/guias/brinquedos
+   (`assets/img/acessorios.jpg`) veio em 141×176px, bem menor que as outras duas.
+   Fica visível no card, mas com menos nitidez. Se a loja tiver uma foto maior desse
+   expositor, vale substituir.
+2. **Mapa** — o `iframe` usa o endereço em texto. Se a loja tiver ficha no Google Maps,
+   troque pelo código de incorporação oficial.
+3. **Versão desktop** — já implementada; ver a seção abaixo com o resumo das classes e IDs.
 
-## 🚧 Status do projeto
+## Referência rápida de classes e IDs
 
-Projeto em desenvolvimento. A estrutura HTML inicial foi criada e as etapas de estilização, inclusão de imagens, responsividade e funcionalidades serão desenvolvidas posteriormente.
+O CSS é mobile-first: o estilo base é o layout de celular e as media queries com
+`min-width: 640px`, `768px`, `1024px` e `1280px` ampliam o layout progressivamente
+até o desktop (faixa fixa de endereço/horário, cards com hover, "sobre" em 3 colunas).
+
+- Estrutura: `.container`, `.section`, `.section--alt`, `.section--verde`, `.section__grade`, `.section__title`, `.section__cabecalho`
+- Cabeçalho: `.header`, `.header__top`, `.header__bottom`, `.header--compacto`, `.menu`, `.menu__lista`, `.menu-botao`
+- Conteúdo: `.hero`, `.destaques`, `.servicos`, `.marcas`, `.bairros`, `.fotos`, `.horarios`, `.contatos`, `.mapa`
+- Rodapé: `.cta`, `.footer`, `.fab-whats`
+- IDs de seção: `#topo`, `#sobre`, `#servicos`, `#marcas`, `#entrega`, `#fotos`, `#visite`, `#contato`
+
+## Dados usados
+
+Todas as informações vieram do questionário respondido pela loja (Entrega 1):
+endereço, horário, WhatsApp, Instagram, produtos, marcas, regiões de entrega e o
+destaque da ração a granel.
