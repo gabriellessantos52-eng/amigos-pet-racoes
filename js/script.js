@@ -7,7 +7,18 @@
 // 4. Botão flutuante some perto do rodapé
 // 5. Link ativo conforme a seção visível
 // 6. Aviso de loja aberta / fechada
-// 7. Ano do rodapé
+// ---------- 7. Ano do rodapé ----------
+  var ano = document.getElementById('ano');
+  if (ano) ano.textContent = new Date().getFullYear();
+
+  // ---------- 8. Voltar ao topo ----------
+  // #topo é o header sticky, então a âncora não funciona: rolamos direto para 0.
+  document.querySelectorAll('a[href="#topo"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
 // =========================================================
 
 document.addEventListener('DOMContentLoaded', function () {
